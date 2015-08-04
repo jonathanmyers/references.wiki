@@ -1,4 +1,4 @@
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
 <html xmlns="http://www.w3.org/1999/xhtml" itemscope="" itemtype="http://schema.org/WebPage">
 <head>
 <meta http-equiv="X-UA-Compatible" content="chrome=1" />
@@ -15,7 +15,7 @@ d.JOT_formatRelativeToNow=function(c,a){var b=((new Date).getTime()-c)/6E4;if(14
 
   
 
-  var breadcrumbs = [{"path":"/a/simpleenergy.com/engineering-books/home","deleted":false,"title":"Resources for engineering and other nerdly pursuits","dir":"ltr"}];
+  var breadcrumbs = [{"deleted":false,"title":"Resources for engineering and other nerdly pursuits","dir":"ltr"}];
   var JOT_clearDotPath = 'https://ssl.gstatic.com/sites/p/28d687/system/app/images/cleardot.gif';
 
   
@@ -26,7 +26,7 @@ d.JOT_formatRelativeToNow=function(c,a){var b=((new Date).getTime()-c)/6E4;if(14
 
   
 
-  var webspace = {"enableAnalytics":false,"pageSharingId":"jotspot_page","enableUniversalAnalytics":false,"sharingPolicy":"OPENED_WITH_INDICATOR","siteTitle":"Eng Books etc.","isStartPageEnabled":true,"adsensePublisherId":null,"features":{"languageSelectDefaultTextSetToDefault":true,"validateClientGvizDataSourceUrls":true,"moreMobileStyleImprovements":true,"accessibleSortingButtons":false,"driveImageLinkFromOnepick":true,"analyticsFullSamplingRate":true,"domainAnalyticsInGAOnly":true,"noCaptcha":true,"fileCabinetScreenReaderFix":true,"updatedTosAndPrivacyLinks":null,"pageDrafts":false,"mobileOrientationFix":true,"plusBadge":false,"pdfEmbedSupport":false,"jsClickFix":true},"isPublic":false,"isConsumer":false,"serverFlags":{"cajaBaseUrl":"//www.gstatic.com/caja","cajaDebugMode":false},"onepickBaseUrl":"https://docs.google.com","domainAnalyticsAccountId":"UA-17942534-4","plusPageId":"","signInUrl":"https://www.google.com/a/SelectSession?continue\u003dhttps://sites.google.com/a/simpleenergy.com/engineering-books/home?showPrintDialog%3D1%26tmpl%3D%252Fsystem%252Fapp%252Ftemplates%252Fprint%252F\u0026service\u003djotspot","analyticsAccountId":"","scottyUrl":"/_/upload","homePath":"/","siteNoticeUrlEnabled":null,"plusPageUrl":"","adsensePromoClickedOrSiteIneligible":true,"csiReportUri":"https://gg.google.com/csi","sharingId":"jotspot","termsUrl":"//www.google.com/intl/en/policies/terms/","gvizVersion":1,"editorResources":{"sitelayout":["https://ssl.gstatic.com/sites/p/28d687/system/app/css/sitelayouteditor.css"],"text":["https://ssl.gstatic.com/sites/p/28d687/system/js/codemirror.js","https://ssl.gstatic.com/sites/p/28d687/system/app/css/codemirror_css.css","https://ssl.gstatic.com/sites/p/28d687/system/js/trog_edit__en.js","https://ssl.gstatic.com/sites/p/28d687/system/app/css/trogedit.css","/a/simpleenergy.com/engineering-books/_/rsrc/1438069146000/system/app/css/editor.css","https://ssl.gstatic.com/sites/p/28d687/system/app/css/codeeditor.css","/a/simpleenergy.com/engineering-books/_/rsrc/1438069146000/system/app/css/camelot/editor-jfk.css"]},"sharingUrlPrefix":"/_/sharing","isAdsenseEnabled":true,"domain":"simpleenergy.com","baseUri":"/a/simpleenergy.com/engineering-books","name":"engineering-books","siteTemplateId":false,"siteNoticeRevision":null,"siteNoticeUrlAddress":null,"siteNoticeMessage":null,"page":{"isRtlLocale":false,"canDeleteWebspace":false,"isPageDraft":null,"parentPath":null,"parentWuid":null,"siteLocale":"en","timeZone":"America/Los_Angeles","type":"text","title":"Resources for engineering and other nerdly pursuits","locale":"en","wuid":"wuid:gx:5c41926f9205f3e1","revision":31,"path":"/home","isSiteRtlLocale":false,"pageInheritsPermissions":null,"name":"home","canChangePath":false,"state":"","properties":{},"bidiEnabled":false,"currentTemplate":{"path":"/system/app/pagetemplates/text","title":"Web Page"}},"canPublishScriptToAnyone":true,"user":{"keyboardShortcuts":true,"sessionIndex":0,"guest_":false,"displayNameOrEmail":"Thanavath Jaroenvanit","userName":"than","uid":"10028142158086345807","domainUser":true,"renderMobile":false,"domain":null,"namespace":"simpleenergy.com","hasWriteAccess":true,"namespaceUser":true,"primaryEmail":"than@simpleenergy.com","hasAdminAccess":false},"gadgets":{"baseUri":"/a/simpleenergy.com/engineering-books/system/app/pages/gadgets"}};
+
   webspace.page.breadcrumbs = breadcrumbs;
 
   
@@ -266,12 +266,7 @@ d.JOT_formatRelativeToNow=function(c,a){var b=((new Date).getTime()-c)/6E4;if(14
     
     </style>
 <link rel="stylesheet" type="text/css" href="https://ssl.gstatic.com/sites/p/28d687/system/app/themes/ski/standard-css-ski-ltr-ltr.css" />
-<link rel="stylesheet" type="text/css" href="/a/simpleenergy.com/engineering-books/_/rsrc/1438069146000/system/app/css/overlay.css?cb=ski150goog-ws-leftnone30themedefaultstandard" />
-<link rel="stylesheet" type="text/css" href="/a/simpleenergy.com/engineering-books/_/rsrc/1438069146000/system/app/css/camelot/collaborator-chrome.css" />
-<link rel="stylesheet" type="text/css" href="/a/simpleenergy.com/engineering-books/_/rsrc/1438069146000/system/app/css/camelot/allthemes-view.css" />
-<!--[if IE]>
-          <link rel="stylesheet" type="text/css" href="/a/simpleenergy.com/engineering%2dbooks/system/app/css/camelot/allthemes%2die.css" />
-        <![endif]-->
+
 <script type="text/javascript">
                 window.jstiming.load.tick('cl');
               </script>
