@@ -100,10 +100,10 @@
 
 *   boot2docker
 
-*   no space [solution](https://www.google.com/url?q=https%3A%2F%2Fdocs.docker.com%2Farticles%2Fb2d_volume_resize%2F&sa=D&sntz=1&usg=AFrqEzeusiHcvghbSQTxGEahAr9YueGR9g)
-*   Add insecure registry
+no space [solution](https://www.google.com/url?q=https%3A%2F%2Fdocs.docker.com%2Farticles%2Fb2d_volume_resize%2F&sa=D&sntz=1&usg=AFrqEzeusiHcvghbSQTxGEahAr9YueGR9g)
+Add insecure registry
 
-*   boot2docker ssh "echo /span>EXTRA_ARGS=\"--insecure-registry dockerregistry00.cornell.mgmt:5000\"' | sudo tee -a /var/lib/boot2docker/profile && sudo /etc/init.d/docker restart"
+boot2docker ssh "echo /span>EXTRA_ARGS=\"--insecure-registry dockerregistry00.cornell.mgmt:5000\"' | sudo tee -a /var/lib/boot2docker/profile && sudo /etc/init.d/docker restart"
 
 
 
