@@ -1,54 +1,44 @@
-<div id="sites-chrome-everything" style="direction:ltr">
 
-<div id="sites-chrome-main-wrapper">
+### Resources for engineering and other nerdly pursuits
 
-| 
 
-### <span id="sites-page-title" dir="ltr" tabindex="-1" style="outline: none">Resources for engineering and other nerdly pursuits</span>
-
-<div class="sites-canvas-main">
-
-<div id="sites-canvas-main-content">
 
 | 
 
-<div dir="ltr">
 
-<div>**<font size="4">First Things</font>**</div>
 
-<div>
+**First Things**
 
-*   <font size="3"><span style="line-height:20px">**[How to Organize a Children's Party](http://www.youtube.com/watch?v=Miwb92eZaJg)** and [Cynefin](http://www.youtube.com/watch?v=N7oz366X0-8) - both by Dave Snowden (no relation).</span></font>
 
-*   <font size="3"><span style="line-height:20px">These are somewhat subtle and probably deserve repeat viewing, but don't worry, they're short.</span></font>
-*   <font size="3"><span style="line-height:20px">The core ideas here have to do with complexity and emergent systems: answering questions like "_what should you do when you're not living in a deterministic world anymore?_".</span></font>
 
-*   <font size="3"><span style="line-height:20px">**[Schwaber on Scrum](https://www.youtube.com/watch?v=IyNPeTn8fpo)**
-    </span></font>
+*   **[How to Organize a Children's Party](http://www.youtube.com/watch?v=Miwb92eZaJg)** and [Cynefin](http://www.youtube.com/watch?v=N7oz366X0-8) - both by Dave Snowden (no relation).
 
-*   <font size="3"><span style="line-height:20px">Why would anyone want to do all this scrum business? Here's some context.</span></font>
+*   These are somewhat subtle and probably deserve repeat viewing, but don't worry, they're short.
+*   The core ideas here have to do with complexity and emergent systems: answering questions like "_what should you do when you're not living in a deterministic world anymore?_".
 
-<div><font size="4">**Recruiting, Management & Engineering Culture**</font></div>
+*   **[Schwaber on Scrum](https://www.youtube.com/watch?v=IyNPeTn8fpo)**
+    
 
-</div>
+*   Why would anyone want to do all this scrum business? Here's some context.
 
-<div>
+**Recruiting, Management & Engineering Culture**
 
-*   <font size="3">**[Recruiting Women in Tech](https://www.google.com/url?q=https%3A%2F%2Fmedium.com%2Fmatter%2Fthis-is-the-last-thing-youll-ever-need-to-read-about-sexism-in-tech-56b9a3a77af0&sa=D&sntz=1&usg=AFrqEzeiMc780OUdtnw3oawD3REpb_wiQw)** - Ann Friedman</font>
 
-*   <font size="3">Notes from Etsy on purposefully recruiting women in technology</font>
 
-*   <font size="3"><span style="line-height:20px">[The Goal](http://www.google.com/url?q=http%3A%2F%2Fwww.amazon.com%2FGoal-Process-Ongoing-Improvement%2Fdp%2F0884271951%2F&sa=D&sntz=1&usg=AFrqEzdfUIZv2MDf78MaJFQHt6SwdwAqcw) - Eli Goldratt</span></font>
+*   **[Recruiting Women in Tech](https://www.google.com/url?q=https%3A%2F%2Fmedium.com%2Fmatter%2Fthis-is-the-last-thing-youll-ever-need-to-read-about-sexism-in-tech-56b9a3a77af0&sa=D&sntz=1&usg=AFrqEzeiMc780OUdtnw3oawD3REpb_wiQw)** - Ann Friedman</font>
 
-*   <font size="3"><span style="line-height:20px">About lean and the theory of constraints - i</span></font><span style="line-height:20px;font-size:medium;background-color:transparent">t's a novel, more or less, and imminently readable. Lots of good stuff in here.</span>
+*   Notes from Etsy on purposefully recruiting women in technology
 
-*   <font size="3"><span style="line-height:20px">[**Managing Humans**](http://www.google.com/url?q=http%3A%2F%2Fwww.amazon.com%2FManaging-Humans-Humorous-Software-Engineering%2Fdp%2F1430243147%2F&sa=D&sntz=1&usg=AFrqEzd6zbPZBctUTKc9_WMp23_7fey9fQ) - Rands</span></font>
+*   [The Goal](http://www.google.com/url?q=http%3A%2F%2Fwww.amazon.com%2FGoal-Process-Ongoing-Improvement%2Fdp%2F0884271951%2F&sa=D&sntz=1&usg=AFrqEzdfUIZv2MDf78MaJFQHt6SwdwAqcw) - Eli Goldratt
 
-*   <font size="3"><span style="line-height:20px">Managing engineering teams = b</span></font><span style="line-height:20px;font-size:medium;background-color:transparent">asically various ways to not be a jerk and still get things done.</span>
+*   About lean and the theory of constraints - it's a novel, more or less, and imminently readable. Lots of good stuff in here.
 
-*   <font size="3"><span style="line-height:20px">**[Blameless PostMortems](https://www.google.com/url?q=https%3A%2F%2Fcodeascraft.com%2F2012%2F05%2F22%2Fblameless-postmortems%2F&sa=D&sntz=1&usg=AFrqEzfzlH0gA1xNJQQzZNU9tx4us8iF4g)** - John Allspaw</span></font>
+*   [**Managing Humans**](http://www.google.com/url?q=http%3A%2F%2Fwww.amazon.com%2FManaging-Humans-Humorous-Software-Engineering%2Fdp%2F1430243147%2F&sa=D&sntz=1&usg=AFrqEzd6zbPZBctUTKc9_WMp23_7fey9fQ) - Rands
 
-*   <font size="3"><span style="line-height:20px">How to productively manage errors and mistakes</span></font>
+*   Managing engineering teams = basically various ways to not be a jerk and still get things done.
+
+*   **[Blameless PostMortems](https://www.google.com/url?q=https%3A%2F%2Fcodeascraft.com%2F2012%2F05%2F22%2Fblameless-postmortems%2F&sa=D&sntz=1&usg=AFrqEzfzlH0gA1xNJQQzZNU9tx4us8iF4g)** - John Allspaw
+*   How to productively manage errors and mistakes
 
 *   <font size="3"><span style="line-height:20px">**[Leading Snowflakes](http://www.google.com/url?q=http%3A%2F%2Fleadingsnowflakes.com%2F&sa=D&sntz=1&usg=AFrqEzf-QEJZLiKmdxYQPlZB_SdIk793GQ)**</span></font>
 
@@ -158,4 +148,3 @@
 
 </div>
 
-<script xmlns="http://www.w3.org/1999/xhtml" type="text/javascript">window.jstiming.load.tick('sjl');</script> <script xmlns="http://www.w3.org/1999/xhtml" type="text/javascript">window.jstiming.load.tick('jl');</script> <script xmlns="http://www.w3.org/1999/xhtml">sites.core.Analytics.createTracker(); sites.core.Analytics.trackPageview();</script> <script xmlns="http://www.w3.org/1999/xhtml">window.onload = function() { if (false) { JOT_setMobilePreview(); } var loadTimer = window.jstiming.load; loadTimer.tick("ol"); loadTimer["name"] = "load," + webspace.page.type + ",user_page"; window.jstiming.report(loadTimer, {}, 'https://gg.google.com/csi'); }</script> <script xmlns="http://www.w3.org/1999/xhtml" type="text/javascript">JOT_manageEditMode();</script> <script xmlns="http://www.w3.org/1999/xhtml" type="text/javascript">JOT_insertAnalyticsCode(false, false);</script> <script xmlns="http://www.w3.org/1999/xhtml" type="text/javascript">var maestroRunner = new gsites.pages.view.SitesMaestroRunner( webspace, "en"); maestroRunner.initListeners(); maestroRunner.installEditRender();</script> <script xmlns="http://www.w3.org/1999/xhtml" type="text/javascript" defer="true">//<![CDATA[ // Decorate any fastUI buttons on the page with a class of 'goog-button'. if (webspace.user.hasWriteAccess) { JOT_decorateButtons(); } // Fires delayed events. (function() { JOT_fullyLoaded = true; var delayedEvents = JOT_delayedEvents; for (var x = 0; x < delayedEvents.length; x++) { var event = delayedEvents[x]; JOT_postEvent(event.eventName, event.eventSrc, event.payload); } JOT_delayedEvents = null; JOT_postEvent('pageLoaded'); })(); //]]></script> <script xmlns="http://www.w3.org/1999/xhtml" type="text/javascript">JOT_postEvent('decorateGvizCharts');</script> <script type="text/javascript">window.setTimeout(window.print, 1000);</script>
