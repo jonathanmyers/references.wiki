@@ -25,7 +25,7 @@
 
 
 
-*   **[Recruiting Women in Tech](https://www.google.com/url?q=https%3A%2F%2Fmedium.com%2Fmatter%2Fthis-is-the-last-thing-youll-ever-need-to-read-about-sexism-in-tech-56b9a3a77af0&sa=D&sntz=1&usg=AFrqEzeiMc780OUdtnw3oawD3REpb_wiQw)** - Ann Friedman</font>
+*   **[Recruiting Women in Tech](https://www.google.com/url?q=https%3A%2F%2Fmedium.com%2Fmatter%2Fthis-is-the-last-thing-youll-ever-need-to-read-about-sexism-in-tech-56b9a3a77af0&sa=D&sntz=1&usg=AFrqEzeiMc780OUdtnw3oawD3REpb_wiQw)** - Ann Friedman
 
 *   Notes from Etsy on purposefully recruiting women in technology
 
@@ -40,111 +40,111 @@
 *   **[Blameless PostMortems](https://www.google.com/url?q=https%3A%2F%2Fcodeascraft.com%2F2012%2F05%2F22%2Fblameless-postmortems%2F&sa=D&sntz=1&usg=AFrqEzfzlH0gA1xNJQQzZNU9tx4us8iF4g)** - John Allspaw
 *   How to productively manage errors and mistakes
 
-*   <font size="3"><span style="line-height:20px">**[Leading Snowflakes](http://www.google.com/url?q=http%3A%2F%2Fleadingsnowflakes.com%2F&sa=D&sntz=1&usg=AFrqEzf-QEJZLiKmdxYQPlZB_SdIk793GQ)**</span></font>
+*   **[Leading Snowflakes](http://www.google.com/url?q=http%3A%2F%2Fleadingsnowflakes.com%2F&sa=D&sntz=1&usg=AFrqEzf-QEJZLiKmdxYQPlZB_SdIk793GQ)**
 
-*   <font size="3"><span style="line-height:20px">The Engineer's Manager's Playbook</span></font>
+*   The Engineer's Manager's Playbook
 
-</div>
 
-**<font size="4">Engineering & Software Design</font>**
 
-<div>
+**Engineering & Software Design**
 
-*   <font size="3"><span style="line-height:20px">[**Scalability Rules**](http://www.google.com/url?q=http%3A%2F%2Fwww.amazon.com%2FScalability-Rules-Principles-Scaling-Sites%2Fdp%2F0321753887%2F&sa=D&sntz=1&usg=AFrqEzeTT7e6-yaMQmYCEtnx8dKNF5z3Lw) - a little book full of useful tidbits.</span></font>
 
-*   <font size="3"><span style="line-height:20px">Mostly geared toward large-scale consumer web sites, but most of the rules are more widely applicable. Short and to the point.</span></font>
 
-*   <font size="3"><span style="line-height:20px">[SImple Made Easy](http://www.google.com/url?q=http%3A%2F%2Fwww.infoq.com%2Fpresentations%2FSimple-Made-Easy&sa=D&sntz=1&usg=AFrqEzfFji-kZ3GNw5UpJLP4nDY1tNc1Jw) - Rich Hickey drops knowledge.</span></font>
+*   [**Scalability Rules**](http://www.google.com/url?q=http%3A%2F%2Fwww.amazon.com%2FScalability-Rules-Principles-Scaling-Sites%2Fdp%2F0321753887%2F&sa=D&sntz=1&usg=AFrqEzeTT7e6-yaMQmYCEtnx8dKNF5z3Lw) - a little book full of useful tidbits.
 
-*   <font color="#666666" size="3"><span style="line-height:20px"><span style="font-family:Helvetica Neue,Helvetica,Arial,sans-serif;line-height:20px">Like many other language authors he has some strong opinions - take with a grain of salt. That said there are lots of good ideas in this talk.</span></span></font>
+*   Mostly geared toward large-scale consumer web sites, but most of the rules are more widely applicable. Short and to the point.
 
-*   <font size="3"><span style="line-height:20px">[**Boundaries**](http://www.google.com/url?q=http%3A%2F%2Fpyvideo.org%2Fvideo%2F1670%2Fboundaries&sa=D&sntz=1&usg=AFrqEzeJuETL4nkqiIq7Wm3IK9X9cQoqow) - Gary Bernhardt</span></font>
+*   [SImple Made Easy](http://www.google.com/url?q=http%3A%2F%2Fwww.infoq.com%2Fpresentations%2FSimple-Made-Easy&sa=D&sntz=1&usg=AFrqEzfFji-kZ3GNw5UpJLP4nDY1tNc1Jw) - Rich Hickey drops knowledge.
 
-*   <font color="#666666" size="3"><span style="line-height:20px"><span style="font-family:Helvetica Neue,Helvetica,Arial,sans-serif;line-height:20px">An exploration of the boundaries between pieces of code, including: isolated testing, behavior vs. data, mutation vs. immutability, how data shape affords parallelism, transforming interface dependencies into data dependencies, and what it might look like to build systems using all of these to guide the boundaries between objects and components.</span></span></font>
+*   Like many other language authors he has some strong opinions - take with a grain of salt. That said there are lots of good ideas in this talk.
 
-*   <font color="#666666" face="Helvetica Neue, Helvetica, Arial, sans-serif" size="3"><span style="line-height:20px">**[Microservices](http://www.google.com/url?q=http%3A%2F%2Fmartinfowler.com%2Farticles%2Fmicroservices.html&sa=D&sntz=1&usg=AFrqEzckkiudHFtotZdYWREkv1d58pL8Fw)** - Martin Fowler</span></font>
+*   [**Boundaries**](http://www.google.com/url?q=http%3A%2F%2Fpyvideo.org%2Fvideo%2F1670%2Fboundaries&sa=D&sntz=1&usg=AFrqEzeJuETL4nkqiIq7Wm3IK9X9cQoqow) - Gary Bernhardt
 
-*   <font color="#666666" face="Helvetica Neue, Helvetica, Arial, sans-serif" size="3"><span style="line-height:20px">What is everyone talking about when they're blathering on about microservices?! (This is what we're talking about)</span></font>
+*   An exploration of the boundaries between pieces of code, including: isolated testing, behavior vs. data, mutation vs. immutability, how data shape affords parallelism, transforming interface dependencies into data dependencies, and what it might look like to build systems using all of these to guide the boundaries between objects and components.
 
-*   <font color="#666666" face="Helvetica Neue, Helvetica, Arial, sans-serif" size="3"><span style="line-height:20px">**[The Log](http://www.google.com/url?q=http%3A%2F%2Fengineering.linkedin.com%2Fdistributed-systems%2Flog-what-every-software-engineer-should-know-about-real-time-datas-unifying&sa=D&sntz=1&usg=AFrqEzfNNN1aXsREZJnF3i5574dpEhN48w)** - Jay Kreps</span></font>
+*   **[Microservices](http://www.google.com/url?q=http%3A%2F%2Fmartinfowler.com%2Farticles%2Fmicroservices.html&sa=D&sntz=1&usg=AFrqEzckkiudHFtotZdYWREkv1d58pL8Fw)** - Martin Fowler
 
-*   <font color="#666666" face="Helvetica Neue, Helvetica, Arial, sans-serif" size="3"><span style="line-height:20px">How and why LinkedIn uses a central event log as the source of truth for all their systems, and why this is awesome.</span></font>
+*   What is everyone talking about when they're blathering on about microservices?! (This is what we're talking about)
 
-*   <font color="#666666" face="Helvetica Neue, Helvetica, Arial, sans-serif" size="3"><span style="line-height:20px">**[Think Like A Git](http://www.google.com/url?q=http%3A%2F%2Fthink-like-a-git.net%2Fepic.html&sa=D&sntz=1&usg=AFrqEzdXwjMBRumBbzlhryoWolAUkpsLtw)**</span></font>
+*   **[The Log](http://www.google.com/url?q=http%3A%2F%2Fengineering.linkedin.com%2Fdistributed-systems%2Flog-what-every-software-engineer-should-know-about-real-time-datas-unifying&sa=D&sntz=1&usg=AFrqEzfNNN1aXsREZJnF3i5574dpEhN48w)** - Jay Kreps
 
-*   <font color="#666666" face="Helvetica Neue, Helvetica, Arial, sans-serif" size="3"><span style="line-height:20px">I get it, git is awesome, but how does it work, and why? Answers and more questions here.</span></font>
+*   How and why LinkedIn uses a central event log as the source of truth for all their systems, and why this is awesome.
 
-*   <font color="#666666" face="Helvetica Neue, Helvetica, Arial, sans-serif" size="3"><span style="line-height:20px">**[Testing vs. Checking](http://www.google.com/url?q=http%3A%2F%2Fwww.satisfice.com%2Fblog%2Farchives%2F856&sa=D&sntz=1&usg=AFrqEzcYmUO_1ytLhgchZQWI7dpieA6-NA)**</span></font>
+*   **[Think Like A Git](http://www.google.com/url?q=http%3A%2F%2Fthink-like-a-git.net%2Fepic.html&sa=D&sntz=1&usg=AFrqEzdXwjMBRumBbzlhryoWolAUkpsLtw)**
 
-*   <font color="#666666" face="Helvetica Neue, Helvetica, Arial, sans-serif" size="3"><span style="line-height:20px">Can we automate all testing? (hint: no, but the more we automate the better and more insightful our manual testing will be)</span></font>
+*   I get it, git is awesome, but how does it work, and why? Answers and more questions here.
+
+*   **[Testing vs. Checking](http://www.google.com/url?q=http%3A%2F%2Fwww.satisfice.com%2Fblog%2Farchives%2F856&sa=D&sntz=1&usg=AFrqEzcYmUO_1ytLhgchZQWI7dpieA6-NA)**
+
+*   Can we automate all testing? (hint: no, but the more we automate the better and more insightful our manual testing will be)
 
 *   **[Continuous Deployment Podcast](http://www.google.com/url?q=http%3A%2F%2Fwww.se-radio.net%2F2015%2F02%2Fepisode-221-jez-humble-on-continuous-delivery%2F&sa=D&sntz=1&usg=AFrqEzd3LAZ8lt3Nblm944rrFB_X6qkPPw)**
 
-*   <font color="#666666" face="Helvetica Neue, Helvetica, Arial, sans-serif" size="3"><span style="line-height:20px">Why is continuous deployment worth it? Who is it good for? Who uses it now? How to move to continuous deployment?</span></font>
+*   Why is continuous deployment worth it? Who is it good for? Who uses it now? How to move to continuous deployment?
 
-*   <font color="#666666" face="Helvetica Neue, Helvetica, Arial, sans-serif" size="3"><span style="line-height:20px">**[Data Driven Products](http://www.google.com/url?q=http%3A%2F%2Fmcfunley.com%2Fdata-driven-products-now&sa=D&sntz=1&usg=AFrqEze2N_fp12xp2kTwQ35G1lK1qjt_tg)**</span></font>
+*   **[Data Driven Products](http://www.google.com/url?q=http%3A%2F%2Fmcfunley.com%2Fdata-driven-products-now&sa=D&sntz=1&usg=AFrqEze2N_fp12xp2kTwQ35G1lK1qjt_tg)**
 
-*   <font color="#666666" face="Helvetica Neue, Helvetica, Arial, sans-serif" size="3"><span style="line-height:20px">a talk about how to measure whether the cool thing you want to build will actually have an impact</span></font>
+*   a talk about how to measure whether the cool thing you want to build will actually have an impact
 
-<font color="#666666" face="Helvetica Neue, Helvetica, Arial, sans-serif"><font>
 
-<div style="font-size:large;line-height:20px;font-weight:bold"><font color="#666666" face="Helvetica Neue, Helvetica, Arial, sans-serif"><span style="line-height:20px">**<font size="4">Docker</font>**</span></font></div>
 
-<div>
+**Docker**
+
+
 
 *   **[Optimizing Dockerfiles](http://www.google.com/url?q=http%3A%2F%2Fwww.centurylinklabs.com%2Foptimizing-docker-images%2F&sa=D&sntz=1&usg=AFrqEzfXBZSwaACvhiqjhMDLmDv-QyIlCA)**
 
-*   <font color="#666666" face="Helvetica Neue, Helvetica, Arial, sans-serif" size="3"><span style="line-height:20px"><span style="font-weight:normal">If you're making</span> Dockerfiles <span style="font-weight:normal">you</span> **NEED** <span style="font-weight:normal">to read this. Want to have fast builds? Want to not always be busting the cache when building your</span> dockerfiles<span style="font-weight:normal">?</span></span></font>
+*   If you're making Dockerfiles you **NEED** to read this. Want to have fast builds? Want to not always be busting the cache when building your dockerfiles?
 
-*   <font size="3"><span style="line-height:20px">**[Add vs. Copy](http://www.google.com/url?q=http%3A%2F%2Fwww.centurylinklabs.com%2Fdockerfile-add-vs-copy%2F&sa=D&sntz=1&usg=AFrqEzevwrwPXA_zsiA7MQ78GzVyAEKQBg)**</span></font>
+*   **[Add vs. Copy](http://www.google.com/url?q=http%3A%2F%2Fwww.centurylinklabs.com%2Fdockerfile-add-vs-copy%2F&sa=D&sntz=1&usg=AFrqEzevwrwPXA_zsiA7MQ78GzVyAEKQBg)**
 
-*   <font color="#666666" face="Helvetica Neue, Helvetica, Arial, sans-serif" size="3"><span style="line-height:20px">Great insight into the differences between add vs. copy in a Dockerfile. tl;dr: Use copy almost always.</span></font>
+*   Great insight into the differences between add vs. copy in a Dockerfile. tl;dr: Use copy almost always.
 
-*   <font size="3"><span style="line-height:20px">boot2docker</span></font>
+*   boot2docker
 
-*   <font size="3"><span style="line-height:20px">no space [solution](https://www.google.com/url?q=https%3A%2F%2Fdocs.docker.com%2Farticles%2Fb2d_volume_resize%2F&sa=D&sntz=1&usg=AFrqEzeusiHcvghbSQTxGEahAr9YueGR9g)</span></font>
-*   <font size="3">Add insecure registry</font>
+*   no space [solution](https://www.google.com/url?q=https%3A%2F%2Fdocs.docker.com%2Farticles%2Fb2d_volume_resize%2F&sa=D&sntz=1&usg=AFrqEzeusiHcvghbSQTxGEahAr9YueGR9g)
+*   Add insecure registry
 
-*   <span style="color:rgb(51,51,51);font-family:Consolas,Liberation Mono,Menlo,Courier,monospace;font-size:13.6000003814697px;line-height:1.45;background-color:rgb(247,247,247)">boot2docker ssh</span> <span style="font-family:Consolas,Liberation Mono,Menlo,Courier,monospace;font-size:13.6000003814697px;line-height:1.45;color:rgb(24,54,145);background-color:rgb(247,247,247)"><span>"</span>echo /span>EXTRA_ARGS=<span>\"</span>--insecure-registry dockerregistry00.cornell.mgmt:5000</span><span style="color:rgb(24,54,145);font-family:Consolas,Liberation Mono,Menlo,Courier,monospace;font-size:13.6000003814697px;line-height:1.45">\"</span><span style="color:rgb(24,54,145);font-family:Consolas,Liberation Mono,Menlo,Courier,monospace;font-size:13.6000003814697px;line-height:1.45;background-color:rgb(247,247,247)">' | sudo tee -a /var/lib/boot2docker/profile && sudo /etc/init.d/docker restart</span><span style="color:rgb(24,54,145);font-family:Consolas,Liberation Mono,Menlo,Courier,monospace;font-size:13.6000003814697px;line-height:1.45">"</span>
+*   boot2docker ssh "echo /span>EXTRA_ARGS=\"--insecure-registry dockerregistry00.cornell.mgmt:5000\"' | sudo tee -a /var/lib/boot2docker/profile && sudo /etc/init.d/docker restart"
 
-</div>
 
-**Haskell**</font></font></div>
 
-<div>
+**Haskell**
 
-*   <font size="3"><span style="line-height:20px">[**Learn You a Haskell for Great Good**](http://www.google.com/url?q=http%3A%2F%2Flearnyouahaskell.com%2F&sa=D&sntz=1&usg=AFrqEzeNYOvFgAczRAoqzWw60GUrLrUoAg) - fun and short book.</span></font>
 
-*   <font size="3">Great introduction to Haskell for people new to functional programming. Teaches syntax, some basic functional concepts and some very important core abstractions.</font>
 
-<font color="#666666" face="Helvetica Neue, Helvetica, Arial, sans-serif" size="4"><span style="line-height:20px">**Infrastructure**</span></font></div>
+*   [**Learn You a Haskell for Great Good**](http://www.google.com/url?q=http%3A%2F%2Flearnyouahaskell.com%2F&sa=D&sntz=1&usg=AFrqEzeNYOvFgAczRAoqzWw60GUrLrUoAg) - fun and short book.
 
-<div>
+*   Great introduction to Haskell for people new to functional programming. Teaches syntax, some basic functional concepts and some very important core abstractions.
 
-*   <font color="#666666" face="Helvetica Neue, Helvetica, Arial, sans-serif" size="4"><span style="line-height:20px">**[Kafka podcast](http://www.google.com/url?q=http%3A%2F%2Fwww.se-radio.net%2F2015%2F02%2Fepisode-219-apache-kafka-with-jun-rao%2F&sa=D&sntz=1&usg=AFrqEze5CxmxvVyKMZ0WbUzz8g47SoFh8A) - <span style="color:rgb(97,97,97);font-family:Open Sans;font-size:medium;font-weight:normal;line-height:24px">Good overview, context, and source of additional links.</span>**</span></font>
+**Infrastructure**
 
-<font color="#666666" face="Helvetica Neue, Helvetica, Arial, sans-serif" size="4"><span style="line-height:20px">**Other nerdly pursuits**</span></font></div>
 
-<div>
 
-*   **[The History of Rome Podcast](http://www.google.com/url?q=http%3A%2F%2Fthehistoryofrome.typepad.com%2Fthe_history_of_rome%2Fpage%2F6%2F&sa=D&sntz=1&usg=AFrqEzd4LowKYv-PYLPS_TxsWYjfzx4OJg) -** <font size="3"><span style="line-height:24px">The History of Rome from Romulus and Remus to the end in 476\. Almost 200 1/2 hour to hour long episodes!</span></font>
-*   <font size="3"><span style="line-height:24px">**[Dimensional Modeling](http://www.google.com/url?q=http%3A%2F%2Fbits.owocki.com%2F0k1l1X420a1O%2F20150410_DimensionalModeling.pdf&sa=D&sntz=1&usg=AFrqEzeNCDtHBobCl4359-Z3xNOETRwMWg)** -- Kevin / Heimir's slides about the dimensional modeling class they took in San Fran in April 2015.</span></font>
+*   **[Kafka podcast](http://www.google.com/url?q=http%3A%2F%2Fwww.se-radio.net%2F2015%2F02%2Fepisode-219-apache-kafka-with-jun-rao%2F&sa=D&sntz=1&usg=AFrqEze5CxmxvVyKMZ0WbUzz8g47SoFh8A) - Good overview, context, and source of additional links.**
 
-</div>
+**Other nerdly pursuits**
 
-<div><font color="#666666" face="Helvetica Neue, Helvetica, Arial, sans-serif" size="4"><span style="line-height:20px"></span></font></div>
 
-</div>
 
- |
+*   **[The History of Rome Podcast](http://www.google.com/url?q=http%3A%2F%2Fthehistoryofrome.typepad.com%2Fthe_history_of_rome%2Fpage%2F6%2F&sa=D&sntz=1&usg=AFrqEzd4LowKYv-PYLPS_TxsWYjfzx4OJg) -** The History of Rome from Romulus and Remus to the end in 476\. Almost 200 1/2 hour to hour long episodes!
+*   **[Dimensional Modeling](http://www.google.com/url?q=http%3A%2F%2Fbits.owocki.com%2F0k1l1X420a1O%2F20150410_DimensionalModeling.pdf&sa=D&sntz=1&usg=AFrqEzeNCDtHBobCl4359-Z3xNOETRwMWg)** -- Kevin / Heimir's slides about the dimensional modeling class they took in San Fran in April 2015.
 
-</div>
 
-</div>
+
+
+
+
 
  |
 
-</div>
 
-</div>
+
+
+
+ |
+
+
+
+
 
