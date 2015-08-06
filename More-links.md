@@ -11,13 +11,13 @@
 
 *   **[How to Organize a Children's Party](http://www.youtube.com/watch?v=Miwb92eZaJg)** and [Cynefin](http://www.youtube.com/watch?v=N7oz366X0-8) - both by Dave Snowden (no relation).
 
-*   These are somewhat subtle and probably deserve repeat viewing, but don't worry, they're short.
-*   The core ideas here have to do with complexity and emergent systems: answering questions like "_what should you do when you're not living in a deterministic world anymore?_".
+  These are somewhat subtle and probably deserve repeat viewing, but don't worry, they're short.
+  The core ideas here have to do with complexity and emergent systems: answering questions like "_what should you do when you're not living in a deterministic world anymore?_".
 
 *   **[Schwaber on Scrum](https://www.youtube.com/watch?v=IyNPeTn8fpo)**
-    
+     Why would anyone want to do all this scrum business? Here's some context.
 
-*   Why would anyone want to do all this scrum business? Here's some context.
+* [Scaled Agile Framework](http://www.scaledagileframework.com/) In situations where you need/want a highly structured agile approach in a relatively large organization, I've had a really good experience with this methodology
 
 **Recruiting, Management & Engineering Culture**
 
@@ -127,7 +127,6 @@ boot2docker ssh "echo /span>EXTRA_ARGS=\"--insecure-registry dockerregistry00.co
 
 *   **[The History of Rome Podcast](http://www.google.com/url?q=http%3A%2F%2Fthehistoryofrome.typepad.com%2Fthe_history_of_rome%2Fpage%2F6%2F&sa=D&sntz=1&usg=AFrqEzd4LowKYv-PYLPS_TxsWYjfzx4OJg) -** The History of Rome from Romulus and Remus to the end in 476\. Almost 200 1/2 hour to hour long episodes!
 *   **[Dimensional Modeling](http://www.google.com/url?q=http%3A%2F%2Fbits.owocki.com%2F0k1l1X420a1O%2F20150410_DimensionalModeling.pdf&sa=D&sntz=1&usg=AFrqEzeNCDtHBobCl4359-Z3xNOETRwMWg)** -- Kevin / Heimir's slides about the dimensional modeling class they took in San Fran in April 2015.
-
 
 
 
