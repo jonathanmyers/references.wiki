@@ -9,8 +9,6 @@
 
 **First Things**
 
-
-
 *   **[How to Organize a Children's Party](http://www.youtube.com/watch?v=Miwb92eZaJg)** and [Cynefin](http://www.youtube.com/watch?v=N7oz366X0-8) - both by Dave Snowden (no relation).
 
 *   These are somewhat subtle and probably deserve repeat viewing, but don't worry, they're short.
@@ -129,21 +127,6 @@
 
 *   **[The History of Rome Podcast](http://www.google.com/url?q=http%3A%2F%2Fthehistoryofrome.typepad.com%2Fthe_history_of_rome%2Fpage%2F6%2F&sa=D&sntz=1&usg=AFrqEzd4LowKYv-PYLPS_TxsWYjfzx4OJg) -** The History of Rome from Romulus and Remus to the end in 476\. Almost 200 1/2 hour to hour long episodes!
 *   **[Dimensional Modeling](http://www.google.com/url?q=http%3A%2F%2Fbits.owocki.com%2F0k1l1X420a1O%2F20150410_DimensionalModeling.pdf&sa=D&sntz=1&usg=AFrqEzeNCDtHBobCl4359-Z3xNOETRwMWg)** -- Kevin / Heimir's slides about the dimensional modeling class they took in San Fran in April 2015.
-
-
-
-
-
-
-
- |
-
-
-
-
-
- |
-
 
 
 
