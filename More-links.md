@@ -24,19 +24,18 @@
 
 
 *   **[Recruiting Women in Tech](https://www.google.com/url?q=https%3A%2F%2Fmedium.com%2Fmatter%2Fthis-is-the-last-thing-youll-ever-need-to-read-about-sexism-in-tech-56b9a3a77af0&sa=D&sntz=1&usg=AFrqEzeiMc780OUdtnw3oawD3REpb_wiQw)** - Ann Friedman
-
-*   Notes from Etsy on purposefully recruiting women in technology
+ Notes from Etsy on purposefully recruiting women in technology
 
 *   [The Goal](http://www.google.com/url?q=http%3A%2F%2Fwww.amazon.com%2FGoal-Process-Ongoing-Improvement%2Fdp%2F0884271951%2F&sa=D&sntz=1&usg=AFrqEzdfUIZv2MDf78MaJFQHt6SwdwAqcw) - Eli Goldratt
 
-*   About lean and the theory of constraints - it's a novel, more or less, and imminently readable. Lots of good stuff in here.
+About lean and the theory of constraints - it's a novel, more or less, and imminently readable. Lots of good stuff in here.
 
 *   [**Managing Humans**](http://www.google.com/url?q=http%3A%2F%2Fwww.amazon.com%2FManaging-Humans-Humorous-Software-Engineering%2Fdp%2F1430243147%2F&sa=D&sntz=1&usg=AFrqEzd6zbPZBctUTKc9_WMp23_7fey9fQ) - Rands
 
-*   Managing engineering teams = basically various ways to not be a jerk and still get things done.
+Managing engineering teams = basically various ways to not be a jerk and still get things done.
 
 *   **[Blameless PostMortems](https://www.google.com/url?q=https%3A%2F%2Fcodeascraft.com%2F2012%2F05%2F22%2Fblameless-postmortems%2F&sa=D&sntz=1&usg=AFrqEzfzlH0gA1xNJQQzZNU9tx4us8iF4g)** - John Allspaw
-*   How to productively manage errors and mistakes
+How to productively manage errors and mistakes
 
 *   **[Leading Snowflakes](http://www.google.com/url?q=http%3A%2F%2Fleadingsnowflakes.com%2F&sa=D&sntz=1&usg=AFrqEzf-QEJZLiKmdxYQPlZB_SdIk793GQ)**
 
@@ -50,39 +49,39 @@
 
 *   [**Scalability Rules**](http://www.google.com/url?q=http%3A%2F%2Fwww.amazon.com%2FScalability-Rules-Principles-Scaling-Sites%2Fdp%2F0321753887%2F&sa=D&sntz=1&usg=AFrqEzeTT7e6-yaMQmYCEtnx8dKNF5z3Lw) - a little book full of useful tidbits.
 
-*   Mostly geared toward large-scale consumer web sites, but most of the rules are more widely applicable. Short and to the point.
+Mostly geared toward large-scale consumer web sites, but most of the rules are more widely applicable. Short and to the point.
 
 *   [SImple Made Easy](http://www.google.com/url?q=http%3A%2F%2Fwww.infoq.com%2Fpresentations%2FSimple-Made-Easy&sa=D&sntz=1&usg=AFrqEzfFji-kZ3GNw5UpJLP4nDY1tNc1Jw) - Rich Hickey drops knowledge.
 
-*   Like many other language authors he has some strong opinions - take with a grain of salt. That said there are lots of good ideas in this talk.
+Like many other language authors he has some strong opinions - take with a grain of salt. That said there are lots of good ideas in this talk.
 
 *   [**Boundaries**](http://www.google.com/url?q=http%3A%2F%2Fpyvideo.org%2Fvideo%2F1670%2Fboundaries&sa=D&sntz=1&usg=AFrqEzeJuETL4nkqiIq7Wm3IK9X9cQoqow) - Gary Bernhardt
 
-*   An exploration of the boundaries between pieces of code, including: isolated testing, behavior vs. data, mutation vs. immutability, how data shape affords parallelism, transforming interface dependencies into data dependencies, and what it might look like to build systems using all of these to guide the boundaries between objects and components.
+An exploration of the boundaries between pieces of code, including: isolated testing, behavior vs. data, mutation vs. immutability, how data shape affords parallelism, transforming interface dependencies into data dependencies, and what it might look like to build systems using all of these to guide the boundaries between objects and components.
 
 *   **[Microservices](http://www.google.com/url?q=http%3A%2F%2Fmartinfowler.com%2Farticles%2Fmicroservices.html&sa=D&sntz=1&usg=AFrqEzckkiudHFtotZdYWREkv1d58pL8Fw)** - Martin Fowler
 
-*   What is everyone talking about when they're blathering on about microservices?! (This is what we're talking about)
+What is everyone talking about when they're blathering on about microservices?! (This is what we're talking about)
 
 *   **[The Log](http://www.google.com/url?q=http%3A%2F%2Fengineering.linkedin.com%2Fdistributed-systems%2Flog-what-every-software-engineer-should-know-about-real-time-datas-unifying&sa=D&sntz=1&usg=AFrqEzfNNN1aXsREZJnF3i5574dpEhN48w)** - Jay Kreps
 
-*   How and why LinkedIn uses a central event log as the source of truth for all their systems, and why this is awesome.
+How and why LinkedIn uses a central event log as the source of truth for all their systems, and why this is awesome.
 
 *   **[Think Like A Git](http://www.google.com/url?q=http%3A%2F%2Fthink-like-a-git.net%2Fepic.html&sa=D&sntz=1&usg=AFrqEzdXwjMBRumBbzlhryoWolAUkpsLtw)**
 
-*   I get it, git is awesome, but how does it work, and why? Answers and more questions here.
+I get it, git is awesome, but how does it work, and why? Answers and more questions here.
 
 *   **[Testing vs. Checking](http://www.google.com/url?q=http%3A%2F%2Fwww.satisfice.com%2Fblog%2Farchives%2F856&sa=D&sntz=1&usg=AFrqEzcYmUO_1ytLhgchZQWI7dpieA6-NA)**
 
-*   Can we automate all testing? (hint: no, but the more we automate the better and more insightful our manual testing will be)
+Can we automate all testing? (hint: no, but the more we automate the better and more insightful our manual testing will be)
 
 *   **[Continuous Deployment Podcast](http://www.google.com/url?q=http%3A%2F%2Fwww.se-radio.net%2F2015%2F02%2Fepisode-221-jez-humble-on-continuous-delivery%2F&sa=D&sntz=1&usg=AFrqEzd3LAZ8lt3Nblm944rrFB_X6qkPPw)**
 
-*   Why is continuous deployment worth it? Who is it good for? Who uses it now? How to move to continuous deployment?
+Why is continuous deployment worth it? Who is it good for? Who uses it now? How to move to continuous deployment?
 
 *   **[Data Driven Products](http://www.google.com/url?q=http%3A%2F%2Fmcfunley.com%2Fdata-driven-products-now&sa=D&sntz=1&usg=AFrqEze2N_fp12xp2kTwQ35G1lK1qjt_tg)**
 
-*   a talk about how to measure whether the cool thing you want to build will actually have an impact
+ a talk about how to measure whether the cool thing you want to build will actually have an impact
 
 
 
@@ -113,7 +112,7 @@ boot2docker ssh "echo /span>EXTRA_ARGS=\"--insecure-registry dockerregistry00.co
 
 *   [**Learn You a Haskell for Great Good**](http://www.google.com/url?q=http%3A%2F%2Flearnyouahaskell.com%2F&sa=D&sntz=1&usg=AFrqEzeNYOvFgAczRAoqzWw60GUrLrUoAg) - fun and short book.
 
-*   Great introduction to Haskell for people new to functional programming. Teaches syntax, some basic functional concepts and some very important core abstractions.
+Great introduction to Haskell for people new to functional programming. Teaches syntax, some basic functional concepts and some very important core abstractions.
 
 **Infrastructure**
 
@@ -126,7 +125,7 @@ boot2docker ssh "echo /span>EXTRA_ARGS=\"--insecure-registry dockerregistry00.co
 
 
 *   **[The History of Rome Podcast](http://www.google.com/url?q=http%3A%2F%2Fthehistoryofrome.typepad.com%2Fthe_history_of_rome%2Fpage%2F6%2F&sa=D&sntz=1&usg=AFrqEzd4LowKYv-PYLPS_TxsWYjfzx4OJg) -** The History of Rome from Romulus and Remus to the end in 476\. Almost 200 1/2 hour to hour long episodes!
-*   **[Dimensional Modeling](http://www.google.com/url?q=http%3A%2F%2Fbits.owocki.com%2F0k1l1X420a1O%2F20150410_DimensionalModeling.pdf&sa=D&sntz=1&usg=AFrqEzeNCDtHBobCl4359-Z3xNOETRwMWg)** -- Kevin / Heimir's slides about the dimensional modeling class they took in San Fran in April 2015.
+
 
 
 
