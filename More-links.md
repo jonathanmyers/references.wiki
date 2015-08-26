@@ -116,7 +116,7 @@ Great introduction to Haskell for people new to functional programming. Teaches 
 
 **Infrastructure**
 
-
+* [This](https://engineering.linkedin.com/distributed-systems/log-what-every-software-engineer-should-know-about-real-time-datas-unifying) is basically the I heart logs book before it was a book.
 
 *   **[Kafka podcast](http://www.google.com/url?q=http%3A%2F%2Fwww.se-radio.net%2F2015%2F02%2Fepisode-219-apache-kafka-with-jun-rao%2F&sa=D&sntz=1&usg=AFrqEze5CxmxvVyKMZ0WbUzz8g47SoFh8A) - Good overview, context, and source of additional links.**
 
@@ -125,7 +125,6 @@ Great introduction to Haskell for people new to functional programming. Teaches 
 
 
 *   **[The History of Rome Podcast](http://www.google.com/url?q=http%3A%2F%2Fthehistoryofrome.typepad.com%2Fthe_history_of_rome%2Fpage%2F6%2F&sa=D&sntz=1&usg=AFrqEzd4LowKYv-PYLPS_TxsWYjfzx4OJg) -** The History of Rome from Romulus and Remus to the end in 476\. Almost 200 1/2 hour to hour long episodes!
-
 
 
 
