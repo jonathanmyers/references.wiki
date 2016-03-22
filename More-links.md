@@ -75,6 +75,9 @@ I get it, git is awesome, but how does it work, and why? Answers and more questi
 
 Can we automate all testing? (hint: no, but the more we automate the better and more insightful our manual testing will be)
 
+*   **[Why Most Unit testing is a waste](http://www.rbcs-us.com/documents/Why-Most-Unit-Testing-is-Waste.pdf)
+Well thought out exploration of software tests, metrics on software tests, and their relationship to program composition and architecture   
+
 *   **[Continuous Deployment Podcast](http://www.google.com/url?q=http%3A%2F%2Fwww.se-radio.net%2F2015%2F02%2Fepisode-221-jez-humble-on-continuous-delivery%2F&sa=D&sntz=1&usg=AFrqEzd3LAZ8lt3Nblm944rrFB_X6qkPPw)**
 
 Why is continuous deployment worth it? Who is it good for? Who uses it now? How to move to continuous deployment?
