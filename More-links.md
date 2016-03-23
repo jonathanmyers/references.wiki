@@ -30,6 +30,9 @@
 
 About lean and the theory of constraints - it's a novel, more or less, and imminently readable. Lots of good stuff in here.
 
+*    [Google's quest to build the perfect team] (http://www.nytimes.com/2016/02/28/magazine/what-google-learned-from-its-quest-to-build-the-perfect-team.html)
+A story about how google's number crunching on teams indicates that trust and vulnerability are key components of high performing teams
+
 *   [**Managing Humans**](http://www.google.com/url?q=http%3A%2F%2Fwww.amazon.com%2FManaging-Humans-Humorous-Software-Engineering%2Fdp%2F1430243147%2F&sa=D&sntz=1&usg=AFrqEzd6zbPZBctUTKc9_WMp23_7fey9fQ) - Rands
 
 Managing engineering teams = basically various ways to not be a jerk and still get things done.
