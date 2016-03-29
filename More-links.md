@@ -111,9 +111,10 @@ Add insecure registry
 boot2docker ssh "echo /span>EXTRA_ARGS=\"--insecure-registry dockerregistry00.cornell.mgmt:5000\"' | sudo tee -a /var/lib/boot2docker/profile && sudo /etc/init.d/docker restart"
 
 **nodejs**
-https://www.joyent.com/developers/node/design
-https://github.com/maxogden/art-of-node#the-art-of-node
-http://callbackhell.com/
+* https://www.joyent.com/developers/node/design
+* https://github.com/maxogden/art-of-node#the-art-of-node
+* http://callbackhell.com/
+* https://university.mongodb.com/courses/M101JS/about
 
 **Haskell**
 
